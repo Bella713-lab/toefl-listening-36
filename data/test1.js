@@ -1429,7 +1429,7 @@ window.TOEFL_TESTS['1'] = {
                   },
                   "answer": "C",
                   "evidence": "When launching a new business, entrepreneurs face countless decisions...To address these challenges, some startups adopt a strategy...This approach, known as the Lean Startup methodology",
-                  "explanation": "【教研重点关注】官方答案给的是 C「一种做商业决策的方法」。开头先引出创业者面临无数商业决策（countless decisions），随后介绍精益创业法作为应对决策挑战的策略，并且后文不仅讲了原则，还讲了缺点（drawbacks），因此官方认为 C 比只覆盖「principles」的 B 更宏观准确。",
+                  "explanation": "【教研重点关注】官方答案给的是 C「一种做商业决策的方法」。开头先引出创业者面临无数商业决策（countless decisions），随后介绍精益创业法作为应对决策挑战的策略，并且后文不仅讲了原则，还讲了缺点（drawbacks），因此官方认为 C 比只覆盖「principles」的 B 更宏观准确。 【教研争议提示】全文核心围绕“Lean Startup methodology”及其核心实践/原则（MVP、validated learning）展开，B项最精准；但首段以创业者面临“countless decisions”引出该“approach”，末段亦涉及其局限性，故原答案C（一种商业决策方法）虽偏泛但也有一定依据，建议标为争议题由教师酌情采用B。",
                   "paraphrase": "face countless decisions...adopt a strategy / This approach (Lean Startup) → An approach to making business decisions",
                   "distractors": {
                     "A": {
