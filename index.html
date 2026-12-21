@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 新托福听力 36套真题精研平台</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Cpath d='M18 34v-4a14 14 0 0 1 28 0v4' fill='none' stroke='%23FFFBF5' stroke-width='4.5' stroke-linecap='round'/%3E%3Crect x='14' y='32' width='8' height='16' rx='4' fill='%23FFFBF5'/%3E%3Crect x='42' y='32' width='8' height='16' rx='4' fill='%23FFFBF5'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="top-bar-left">
+        <div class="brand-mark">🎧</div>
+        <div>
+          <h1 class="brand-title">2026 新托福听力 · 36套真题精研平台</h1>
+          <p class="brand-sub" id="testSubtitle">TEST 1 · Module 1 (32题) + Module 2 (15题) · 共 47 题</p>
+        </div>
+      </div>
+      <div class="top-bar-right">
+        <div class="test-selector-wrap">
+          <label for="testSelect" class="sr-only">选择套题</label>
+          <select id="testSelect" class="test-select" title="切换套题"></select>
+        </div>
+        <div class="view-tabs" role="tablist">
+          <button class="view-tab active" data-view="practice" id="tabPractice">✍️ 模考做题</button>
+          <button class="view-tab" data-view="report" id="tabReport">📊 错题解析</button>
+          <button class="view-tab" data-view="phonetics" id="tabPhonetics">🎙️ 错音分析</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-layout">
+      <!-- Left / Main Content Area -->
+      <section class="content-area" id="mainContent">
+        <!-- Rendered dynamically by app.js -->
+      </section>
+
+      <!-- Right Sidebar (Question Map & Quick Controls) -->
+      <aside class="side-panel" id="sidePanel">
+        <!-- Rendered dynamically by app.js -->
+      </aside>
+    </main>
+
+    <!-- Sticky Global Audio Player -->
+    <footer class="audio-dock" id="audioDock">
+      <div class="audio-dock-inner">
+        <div class="audio-info">
+          <span class="audio-badge" id="audioModuleBadge">M1</span>
+          <div class="audio-meta">
+            <div class="audio-title" id="audioNowPlaying">TEST 1 · Module 1 完整音频</div>
+            <div class="audio-clip-hint" id="audioClipHint">点击题干旁「▶ 听本段」可精准切片播放</div>
+          </div>
+        </div>
+
+        <div class="audio-controls">
+          <button class="icon-btn" id="btnRew" title="后退 5 秒 (←)">⏪ 5s</button>
+          <button class="play-btn" id="btnPlayPause" title="播放 / 暂停 (Space)">▶</button>
+          <button class="icon-btn" id="btnFwd" title="前进 5 秒 (→)">5s ⏩</button>
+          <button class="icon-btn" id="btnLoop" title="单段循环开关">🔁 循环: 关</button>
+        </div>
+
+        <div class="audio-progress-wrap">
+          <span class="time-label" id="timeCurrent">00:00</span>
+          <input type="range" id="audioSeek" class="audio-seek" min="0" max="100" value="0" step="0.1" />
+          <span class="time-label" id="timeDuration">00:00</span>
+        </div>
+
+        <div class="audio-speed-wrap">
+          <select id="speedSelect" class="speed-select" title="倍速播放">
+            <option value="0.75">0.75x 慢速</option>
+            <option value="0.85">0.85x 精听</option>
+            <option value="1" selected>1.0x 原速</option>
+            <option value="1.15">1.15x 提速</option>
+            <option value="1.25">1.25x 倍速</option>
+          </select>
+        </div>
+      </div>
+      <audio id="globalAudio" preload="metadata"></audio>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <!-- Data scripts (manifest + on-demand test loader, works over http:// and file://) -->
+  <script src="data/manifest.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
